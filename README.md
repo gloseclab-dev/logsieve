@@ -6,12 +6,12 @@
 
 Zero-dependency Python 3.9+ streaming log analyzer, multi-stage attack correlator, STIX 2.1 exporter, and hardened localhost Dark SOC Workbench by **GloSecLab** (`Ro0t_GSL`).
 
-[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-22d3ee?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Zero Dependencies](https://img.shields.io/badge/Dependencies-0%20Runtime-10b981?style=for-the-badge)](pyproject.toml)
-[![MITRE ATT&amp;CK](https://img.shields.io/badge/MITRE%20ATT%26CK-Mapped-f59e0b?style=for-the-badge)](logsieve/hunters/mitre.py)
-[![STIX 2.1](https://img.shields.io/badge/STIX-2.1%20Bundle-38bdf8?style=for-the-badge)](logsieve/io/report_exporter.py)
-[![Tests 20/20 Passing](https://img.shields.io/badge/Tests-20%2F20%20Passing-10b981?style=for-the-badge)](tests/)
-[![Vendor GloSecLab](https://img.shields.io/badge/Vendor-GloSecLab%20(Ro0t__GSL)-0b0f17?style=for-the-badge)](https://github.com/gloseclab-dev/logsieve)
+[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-10B981?style=for-the-badge)](pyproject.toml)
+[![MITRE ATT&CK](https://img.shields.io/badge/MITRE-ATT%26CK-EF4444?style=for-the-badge)](logsieve/hunters/mitre.py)
+[![STIX 2.1](https://img.shields.io/badge/STIX-2.1-06B6D4?style=for-the-badge)](logsieve/io/report_exporter.py)
+[![Tests 20/20 Passing](https://img.shields.io/badge/Tests-20%2F20%20Passing-22C55E?style=for-the-badge)](tests/)
+[![Vendor GloSecLab](https://img.shields.io/badge/Vendor-GloSecLab-8B5CF6?style=for-the-badge)](https://github.com/gloseclab-dev/logsieve)
 
 </div>
 
