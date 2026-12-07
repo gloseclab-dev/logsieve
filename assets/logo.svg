@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="200" viewBox="0 0 820 200" role="img" aria-label="LogSieve v1.0.0 - High-Speed Threat Hunting &amp; Digital Forensics Engine by GloSecLab">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f17" />
+      <stop offset="60%" stop-color="#0d1524" />
+      <stop offset="100%" stop-color="#09131d" />
+    </linearGradient>
+    <linearGradient id="shield-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="50%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="icon-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.22" />
+      <stop offset="65%" stop-color="#10b981" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0b0f17" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="cyber-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#18263b" stroke-width="0.75" stroke-opacity="0.55" />
+    </pattern>
+    <filter id="glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Obsidian Card Background + Cyber Grid -->
+  <rect x="2" y="2" width="816" height="196" rx="16" fill="url(#bg-grad)" stroke="#1e2d44" stroke-width="2" />
+  <rect x="3" y="3" width="814" height="194" rx="15" fill="url(#cyber-grid)" />
+
+  <!-- Corner HUD Ticks -->
+  <path d="M 20 14 L 14 14 L 14 26 M 800 14 L 806 14 L 806 26 M 20 186 L 14 186 L 14 174 M 800 186 L 806 186 L 806 174"
+        fill="none" stroke="#22d3ee" stroke-width="1.5" stroke-opacity="0.65" />
+
+  <!-- Left Glow Backdrop -->
+  <circle cx="112" cy="100" r="76" fill="url(#icon-glow)" />
+
+  <!-- Glowing Shield + Log-Stream Sieve Icon -->
+  <g transform="translate(52, 34)" filter="url(#glow)">
+    <path d="M 60 6 L 110 24 L 110 66 C 110 98 88 119 60 128 C 32 119 10 98 10 66 L 10 24 Z"
+          fill="#0b1523" fill-opacity="0.92" stroke="url(#shield-grad)" stroke-width="3" stroke-linejoin="round" />
+    <path d="M 60 14 L 102 29 L 102 65 C 102 92 84 110 60 119 C 36 110 18 92 18 65 L 18 29 Z"
+          fill="none" stroke="#1e3a52" stroke-width="1" />
+
+    <!-- Incoming Log Streams -> Sieve Funnel -> Threat Signal -->
+    <line x1="30" y1="42" x2="90" y2="42" stroke="#94a3b8" stroke-width="3.5" stroke-linecap="round" />
+    <line x1="34" y1="56" x2="86" y2="56" stroke="#22d3ee" stroke-width="3.5" stroke-linecap="round" />
+    <line x1="40" y1="70" x2="80" y2="70" stroke="#10b981" stroke-width="3.5" stroke-linecap="round" />
+    <!-- Sieve Mesh / Funnel Bars -->
+    <path d="M 32 48 L 52 78 L 52 98 L 68 104 L 68 78 L 88 48"
+          fill="none" stroke="url(#shield-grad)" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.85" />
+    <!-- Filtered Alert Core -->
+    <circle cx="60" cy="87" r="4.5" fill="#f43f5e" />
+  </g>
+
+  <!-- Typography -->
+  <g transform="translate(198, 88)">
+    <text x="0" y="0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="46" font-weight="800" letter-spacing="3">
+      <tspan fill="#f8fafc">LOG</tspan><tspan fill="#22d3ee"> SIEVE</tspan>
+    </text>
+
+    <!-- v1.0.0 Pill Badge -->
+    <g transform="translate(306, -33)">
+      <rect x="0" y="0" width="84" height="28" rx="14" fill="#0d2638" stroke="#10b981" stroke-width="1.5" />
+      <text x="42" y="19" text-anchor="middle"
+            font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+            font-size="13.5" font-weight="700" fill="#34d399">v1.0.0</text>
+    </g>
+
+    <!-- Accent Divider -->
+    <rect x="0" y="16" width="540" height="2" rx="1" fill="url(#accent-line)" />
+
+    <!-- Subtitle -->
+    <text x="2" y="44"
+          font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="16" font-weight="500" fill="#cbd5e1" letter-spacing="0.4">
+      High-Speed Threat Hunting &amp; Digital Forensics Engine &#8226; <tspan fill="#22d3ee" font-weight="700">GloSecLab</tspan>
+    </text>
+
+    <!-- Micro Telemetry Tags -->
+    <text x="2" y="72"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="11.5" fill="#64748b" letter-spacing="0.8">
+      STREAMING PARSERS &#183; CORRELATION ENGINE &#183; MITRE ATT&amp;CK &#183; STIX 2.1 &#183; DARK SOC WORKBENCH
+    </text>
+  </g>
+</svg>
