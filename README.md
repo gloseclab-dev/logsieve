@@ -6,12 +6,14 @@
 
 Zero-dependency Python 3.9+ streaming log analyzer, multi-stage attack correlator, STIX 2.1 exporter, and hardened localhost Dark SOC Workbench by **GloSecLab** (`Ro0t_GSL`).
 
-[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-10B981?style=for-the-badge)](pyproject.toml)
-[![MITRE ATT&CK](https://img.shields.io/badge/MITRE-ATT%26CK-EF4444?style=for-the-badge)](logsieve/hunters/mitre.py)
-[![STIX 2.1](https://img.shields.io/badge/STIX-2.1-06B6D4?style=for-the-badge)](logsieve/io/report_exporter.py)
-[![Tests 20/20 Passing](https://img.shields.io/badge/Tests-20%2F20%20Passing-22C55E?style=for-the-badge)](tests/)
-[![Vendor GloSecLab](https://img.shields.io/badge/Vendor-GloSecLab-8B5CF6?style=for-the-badge)](https://github.com/gloseclab-dev/logsieve)
+<p align="center">
+  <a href="https://www.python.org/"><img src="assets/badges/python.svg" alt="Python 3.9+"></a>
+  <a href="pyproject.toml"><img src="assets/badges/dependencies.svg" alt="Zero Dependencies"></a>
+  <a href="logsieve/hunters/mitre.py"><img src="assets/badges/mitre.svg" alt="MITRE ATT&CK"></a>
+  <a href="logsieve/io/report_exporter.py"><img src="assets/badges/stix.svg" alt="STIX 2.1"></a>
+  <a href="tests/"><img src="assets/badges/tests.svg" alt="Tests 20/20 Passing"></a>
+  <a href="https://github.com/gloseclab-dev"><img src="assets/badges/vendor.svg" alt="Vendor GloSecLab"></a>
+</p>
 
 </div>
 
